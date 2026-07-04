@@ -1,0 +1,1840 @@
+{
+  "exportedAt": "2026-07-04T07:21:09.955Z",
+  "application": "混合索引模拟文件系统",
+  "description": "基于 inode 与混合索引方式的模拟文件系统镜像",
+  "state": {
+    "version": "1.0.0",
+    "config": {
+      "totalBlocks": 256,
+      "blockSize": 1024,
+      "maxInodes": 64,
+      "directPointers": 6,
+      "metadataBlocks": 7,
+      "dirEntrySize": 64,
+      "pointersPerIndirect": 64,
+      "appVersion": "1.0.0"
+    },
+    "blocks": [
+      {
+        "index": 0,
+        "kind": "superblock",
+        "label": "超级块 SuperBlock",
+        "owner": null
+      },
+      {
+        "index": 1,
+        "kind": "bitmap",
+        "label": "inode 位图",
+        "owner": null
+      },
+      {
+        "index": 2,
+        "kind": "bitmap",
+        "label": "数据块位图",
+        "owner": null
+      },
+      {
+        "index": 3,
+        "kind": "inode-table",
+        "label": "inode 表",
+        "owner": null
+      },
+      {
+        "index": 4,
+        "kind": "inode-table",
+        "label": "inode 表",
+        "owner": null
+      },
+      {
+        "index": 5,
+        "kind": "inode-table",
+        "label": "inode 表",
+        "owner": null
+      },
+      {
+        "index": 6,
+        "kind": "inode-table",
+        "label": "inode 表",
+        "owner": null
+      },
+      {
+        "index": 7,
+        "kind": "dir-data",
+        "label": "根目录 / 的目录项数据块",
+        "owner": 0
+      },
+      {
+        "index": 8,
+        "kind": "dir-data",
+        "label": "目录 documents · 目录项数据",
+        "owner": 1
+      },
+      {
+        "index": 9,
+        "kind": "dir-data",
+        "label": "目录 projects · 目录项数据",
+        "owner": 2
+      },
+      {
+        "index": 10,
+        "kind": "dir-data",
+        "label": "目录 system · 目录项数据",
+        "owner": 3
+      },
+      {
+        "index": 11,
+        "kind": "file-data",
+        "label": "文件 readme.txt · 文件内容数据",
+        "owner": 4
+      },
+      {
+        "index": 12,
+        "kind": "file-data",
+        "label": "文件 readme.txt · 文件内容数据",
+        "owner": 4
+      },
+      {
+        "index": 13,
+        "kind": "file-data",
+        "label": "文件 course-design-plan.md · 文件内容数据",
+        "owner": 5
+      },
+      {
+        "index": 14,
+        "kind": "file-data",
+        "label": "文件 course-design-plan.md · 文件内容数据",
+        "owner": 5
+      },
+      {
+        "index": 15,
+        "kind": "file-data",
+        "label": "文件 course-design-plan.md · 文件内容数据",
+        "owner": 5
+      },
+      {
+        "index": 16,
+        "kind": "file-data",
+        "label": "文件 course-design-plan.md · 文件内容数据",
+        "owner": 5
+      },
+      {
+        "index": 17,
+        "kind": "file-data",
+        "label": "文件 course-design-plan.md · 文件内容数据",
+        "owner": 5
+      },
+      {
+        "index": 18,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 19,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 20,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 21,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 22,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 23,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 24,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 25,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 26,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 27,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 28,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 29,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 30,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 31,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 32,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 33,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 34,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 35,
+        "kind": "file-data",
+        "label": "文件 large-dataset.bin · 文件内容数据",
+        "owner": 6
+      },
+      {
+        "index": 36,
+        "kind": "indirect",
+        "label": "large-dataset.bin 的一级间接索引块",
+        "owner": 6
+      },
+      {
+        "index": 37,
+        "kind": "file-data",
+        "label": "文件 disk-layout.txt · 文件内容数据",
+        "owner": 7
+      },
+      {
+        "index": 38,
+        "kind": "file-data",
+        "label": "文件 disk-layout.txt · 文件内容数据",
+        "owner": 7
+      },
+      {
+        "index": 39,
+        "kind": "file-data",
+        "label": "文件 disk-layout.txt · 文件内容数据",
+        "owner": 7
+      },
+      {
+        "index": 40,
+        "kind": "file-data",
+        "label": "文件 disk-layout.txt · 文件内容数据",
+        "owner": 7
+      },
+      {
+        "index": 41,
+        "kind": "file-data",
+        "label": "文件 disk-layout.txt · 文件内容数据",
+        "owner": 7
+      },
+      {
+        "index": 42,
+        "kind": "file-data",
+        "label": "文件 disk-layout.txt · 文件内容数据",
+        "owner": 7
+      },
+      {
+        "index": 43,
+        "kind": "file-data",
+        "label": "文件 disk-layout.txt · 文件内容数据",
+        "owner": 7
+      },
+      {
+        "index": 44,
+        "kind": "indirect",
+        "label": "disk-layout.txt 的一级间接索引块",
+        "owner": 7
+      },
+      {
+        "index": 45,
+        "kind": "file-data",
+        "label": "文件 tiny.log · 文件内容数据",
+        "owner": 8
+      },
+      {
+        "index": 46,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 47,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 48,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 49,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 50,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 51,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 52,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 53,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 54,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 55,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 56,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 57,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 58,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 59,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 60,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 61,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 62,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 63,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 64,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 65,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 66,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 67,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 68,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 69,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 70,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 71,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 72,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 73,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 74,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 75,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 76,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 77,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 78,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 79,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 80,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 81,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 82,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 83,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 84,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 85,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 86,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 87,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 88,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 89,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 90,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 91,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 92,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 93,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 94,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 95,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 96,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 97,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 98,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 99,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 100,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 101,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 102,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 103,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 104,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 105,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 106,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 107,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 108,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 109,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 110,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 111,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 112,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 113,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 114,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 115,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 116,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 117,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 118,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 119,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 120,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 121,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 122,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 123,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 124,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 125,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 126,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 127,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 128,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 129,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 130,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 131,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 132,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 133,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 134,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 135,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 136,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 137,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 138,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 139,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 140,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 141,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 142,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 143,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 144,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 145,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 146,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 147,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 148,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 149,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 150,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 151,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 152,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 153,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 154,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 155,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 156,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 157,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 158,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 159,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 160,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 161,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 162,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 163,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 164,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 165,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 166,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 167,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 168,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 169,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 170,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 171,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 172,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 173,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 174,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 175,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 176,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 177,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 178,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 179,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 180,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 181,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 182,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 183,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 184,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 185,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 186,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 187,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 188,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 189,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 190,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 191,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 192,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 193,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 194,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 195,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 196,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 197,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 198,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 199,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 200,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 201,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 202,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 203,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 204,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 205,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 206,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 207,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 208,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 209,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 210,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 211,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 212,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 213,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 214,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 215,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 216,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 217,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 218,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 219,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 220,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 221,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 222,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 223,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 224,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 225,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 226,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 227,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 228,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 229,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 230,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 231,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 232,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 233,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 234,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 235,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 236,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 237,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 238,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 239,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 240,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 241,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 242,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 243,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 244,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 245,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 246,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 247,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 248,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 249,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 250,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 251,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 252,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 253,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 254,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      },
+      {
+        "index": 255,
+        "kind": "free",
+        "label": "空闲数据块",
+        "owner": null
+      }
+    ],
+    "inodes": [
+      {
+        "id": 0,
+        "name": "/",
+        "type": "dir",
+        "parent": null,
+        "size": 256,
+        "createdAt": "2026-07-04T07:21:09.954Z",
+        "updatedAt": "2026-07-04T07:21:09.954Z",
+        "direct": [
+          7
+        ],
+        "indirectBlock": null,
+        "indirectPointers": [],
+        "children": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "content": ""
+      },
+      {
+        "id": 1,
+        "name": "documents",
+        "type": "dir",
+        "parent": 0,
+        "size": 64,
+        "createdAt": "2026-07-04T07:21:09.954Z",
+        "updatedAt": "2026-07-04T07:21:09.954Z",
+        "direct": [
+          8
+        ],
+        "indirectBlock": null,
+        "indirectPointers": [],
+        "children": [
+          5
+        ],
+        "content": ""
+      },
+      {
+        "id": 2,
+        "name": "projects",
+        "type": "dir",
+        "parent": 0,
+        "size": 64,
+        "createdAt": "2026-07-04T07:21:09.954Z",
+        "updatedAt": "2026-07-04T07:21:09.954Z",
+        "direct": [
+          9
+        ],
+        "indirectBlock": null,
+        "indirectPointers": [],
+        "children": [
+          6
+        ],
+        "content": ""
+      },
+      {
+        "id": 3,
+        "name": "system",
+        "type": "dir",
+        "parent": 0,
+        "size": 128,
+        "createdAt": "2026-07-04T07:21:09.954Z",
+        "updatedAt": "2026-07-04T07:21:09.955Z",
+        "direct": [
+          10
+        ],
+        "indirectBlock": null,
+        "indirectPointers": [],
+        "children": [
+          7,
+          8
+        ],
+        "content": ""
+      },
+      {
+        "id": 4,
+        "name": "readme.txt",
+        "type": "file",
+        "parent": 0,
+        "size": 2048,
+        "createdAt": "2026-07-04T07:21:09.954Z",
+        "updatedAt": "2026-07-04T07:21:09.954Z",
+        "direct": [
+          11,
+          12
+        ],
+        "indirectBlock": null,
+        "indirectPointers": [],
+        "children": [],
+        "content": "混合索引模拟文件系统演示文件：小文件只使用直接索引块。"
+      },
+      {
+        "id": 5,
+        "name": "course-design-plan.md",
+        "type": "file",
+        "parent": 1,
+        "size": 5120,
+        "createdAt": "2026-07-04T07:21:09.954Z",
+        "updatedAt": "2026-07-04T07:21:09.954Z",
+        "direct": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "indirectBlock": null,
+        "indirectPointers": [],
+        "children": [],
+        "content": "课程设计目标：实现基于 inode 和混合索引方式的可视化模拟文件系统。"
+      },
+      {
+        "id": 6,
+        "name": "large-dataset.bin",
+        "type": "file",
+        "parent": 2,
+        "size": 18432,
+        "createdAt": "2026-07-04T07:21:09.954Z",
+        "updatedAt": "2026-07-04T07:21:09.954Z",
+        "direct": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "indirectBlock": 36,
+        "indirectPointers": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "children": [],
+        "content": "该文件的逻辑大小为 18 KB，前 6 个数据块由直接索引指向，其余 12 个数据块通过一级间接索引块管理。"
+      },
+      {
+        "id": 7,
+        "name": "disk-layout.txt",
+        "type": "file",
+        "parent": 3,
+        "size": 7168,
+        "createdAt": "2026-07-04T07:21:09.954Z",
+        "updatedAt": "2026-07-04T07:21:09.955Z",
+        "direct": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ],
+        "indirectBlock": 44,
+        "indirectPointers": [
+          43
+        ],
+        "children": [],
+        "content": "物理布局：0 超级块；1 inode 位图；2 数据块位图；3-6 inode 表；7-255 数据区。"
+      },
+      {
+        "id": 8,
+        "name": "tiny.log",
+        "type": "file",
+        "parent": 3,
+        "size": 1024,
+        "createdAt": "2026-07-04T07:21:09.955Z",
+        "updatedAt": "2026-07-04T07:21:09.955Z",
+        "direct": [
+          45
+        ],
+        "indirectBlock": null,
+        "indirectPointers": [],
+        "children": [],
+        "content": "日志：启动系统。"
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "currentDir": 0,
+    "selectedInode": 6,
+    "logs": [
+      {
+        "time": "2026-07-04T07:21:09.955Z",
+        "message": "加载完成：演示数据包含小文件、目录和使用一级间接索引的大文件。"
+      },
+      {
+        "time": "2026-07-04T07:21:09.955Z",
+        "message": "创建文件 “tiny.log”（inode 8，1 KB），分配 1 个数据块。"
+      },
+      {
+        "time": "2026-07-04T07:21:09.955Z",
+        "message": "创建文件 “disk-layout.txt”（inode 7，7 KB），分配 7 个数据块，并分配一级间接索引块 #44。"
+      },
+      {
+        "time": "2026-07-04T07:21:09.954Z",
+        "message": "创建文件 “large-dataset.bin”（inode 6，18 KB），分配 18 个数据块，并分配一级间接索引块 #36。"
+      },
+      {
+        "time": "2026-07-04T07:21:09.954Z",
+        "message": "创建文件 “course-design-plan.md”（inode 5，5 KB），分配 5 个数据块。"
+      },
+      {
+        "time": "2026-07-04T07:21:09.954Z",
+        "message": "创建文件 “readme.txt”（inode 4，2 KB），分配 2 个数据块。"
+      },
+      {
+        "time": "2026-07-04T07:21:09.954Z",
+        "message": "创建目录 “system”（inode 3），分配 1 个目录数据块。"
+      },
+      {
+        "time": "2026-07-04T07:21:09.954Z",
+        "message": "创建目录 “projects”（inode 2），分配 1 个目录数据块。"
+      },
+      {
+        "time": "2026-07-04T07:21:09.954Z",
+        "message": "创建目录 “documents”（inode 1），分配 1 个目录数据块。"
+      }
+    ],
+    "updatedAt": "2026-07-04T07:21:09.955Z"
+  }
+}
